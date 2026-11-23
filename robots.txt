@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sujalgit123.github.io/sujalkumarbera/sitemap.xml
