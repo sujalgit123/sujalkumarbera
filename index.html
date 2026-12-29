@@ -49,6 +49,7 @@
 
   <!-- Portfolio Stylesheet (Royal Executive Solid Colors, Zero Gradients) -->
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/live-project-preview.css">
 
   <!-- Structured Data (JSON-LD) for Search Engine Top Ranking -->
   <script type="application/ld+json">
@@ -601,11 +602,25 @@
 
           <!-- HappyCards: Interactive Digital Greeting Card Maker -->
           <article class="project-card" data-category="frontend" data-animate>
-            <div class="project-img-wrapper">
-              <img src="assets/happycards-project.svg" alt="HappyCards yellow-and-black greeting card studio project illustration" class="project-img" loading="lazy" width="600" height="240">
-              <span class="project-badge-tag">Interactive Frontend</span>
+            <div class="project-live-preview" data-project-live-preview>
+              <div class="project-live-preview__bar">
+                <span class="project-live-preview__address"><span class="project-live-preview__dot" aria-hidden="true"></span>Live preview · HappyCards</span>
+                <div class="project-live-preview__modes" role="group" aria-label="HappyCards screen preview">
+                  <button type="button" class="project-live-preview__mode" data-preview-mode="desktop" aria-pressed="true">Desktop</button>
+                  <button type="button" class="project-live-preview__mode" data-preview-mode="mobile" aria-pressed="false">Mobile</button>
+                </div>
+              </div>
+              <div class="project-live-preview__viewport">
+                <iframe class="project-live-preview__frame" src="https://sujalgit123.github.io/Happycards/" title="Live HappyCards homepage preview; scroll inside to explore" loading="lazy" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer"></iframe>
+                <span class="project-live-preview__overlay" aria-hidden="true">SCROLL TO EXPLORE</span>
+              </div>
+              <div class="project-live-preview__info">
+                <span>Scroll inside the preview, no cropping.</span>
+                <a href="https://sujalgit123.github.io/Happycards/" target="_blank" rel="noopener noreferrer">Open full site ↗</a>
+              </div>
             </div>
             <div class="project-body">
+              <span class="project-live-preview__category">Interactive Frontend</span>
               <h3 class="project-title">HappyCards — Digital Greeting Card Maker</h3>
               <p class="project-desc">
                 A responsive, browser-based greeting card studio with 60 illustrated themes across 13 categories, a live customization editor, animated particle headlines, and personalized card sharing through QR codes and WhatsApp. Uses JSON-driven templates and browser storage, with no backend or sign-up required.
@@ -1033,5 +1048,6 @@
 
   <!-- Core JavaScript -->
   <script src="js/main.js"></script>
+  <script src="js/live-project-preview.js"></script>
 </body>
 </html>
