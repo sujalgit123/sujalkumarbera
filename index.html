@@ -584,7 +584,7 @@
         <div class="section-header" data-animate>
           <span class="section-tag"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Portfolio</span>
           <h2 class="section-title">Selected Projects</h2>
-          <p class="section-desc">A showcase of full-stack platforms, database architectures, and high-performance commercial websites.</p>
+          <p class="section-desc">A showcase of full-stack platforms, interactive frontends, database architectures, and high-performance commercial websites.</p>
         </div>
 
         <!-- Filter Buttons -->
@@ -593,10 +593,43 @@
           <button class="filter-btn" data-filter="fullstack">Full-Stack PHP</button>
           <button class="filter-btn" data-filter="ecommerce">E-Commerce &amp; API</button>
           <button class="filter-btn" data-filter="database">Database &amp; SEO</button>
+          <button class="filter-btn" data-filter="frontend">Frontend &amp; Interactive</button>
         </div>
 
         <!-- Projects Grid -->
         <div class="projects-grid">
+
+          <!-- HappyCards: Interactive Digital Greeting Card Maker -->
+          <article class="project-card" data-category="frontend" data-animate>
+            <div class="project-img-wrapper">
+              <img src="assets/happycards-project.svg" alt="HappyCards yellow-and-black greeting card studio project illustration" class="project-img" loading="lazy" width="600" height="240">
+              <span class="project-badge-tag">Interactive Frontend</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">HappyCards — Digital Greeting Card Maker</h3>
+              <p class="project-desc">
+                A responsive, browser-based greeting card studio with 60 illustrated themes across 13 categories, a live customization editor, animated particle headlines, and personalized card sharing through QR codes and WhatsApp. Uses JSON-driven templates and browser storage, with no backend or sign-up required.
+              </p>
+              <div class="project-techs">
+                <span class="project-tech-pill">HTML5</span>
+                <span class="project-tech-pill">CSS3</span>
+                <span class="project-tech-pill">JavaScript ES6+</span>
+                <span class="project-tech-pill">JSON</span>
+                <span class="project-tech-pill">GitHub Pages</span>
+              </div>
+              <div class="project-footer-links">
+                <a href="https://sujalgit123.github.io/Happycards/" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>Live Demo</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com/sujalgit123/Happycards" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
           <!-- Project 1: Sports E-Commerce Website -->
           <article class="project-card" data-category="fullstack ecommerce" data-animate>
             <div class="project-img-wrapper">
@@ -707,7 +740,7 @@
           </article>
 
           <!-- Project 4: Fully Responsive Modern Developer Portfolio -->
-          <article class="project-card" data-category="fullstack" data-animate data-delay="300">
+          <article class="project-card" data-category="fullstack frontend" data-animate data-delay="300">
             <div class="project-img-wrapper">
               <img 
                 src="https://media.giphy.com/media/LmN8OYiY4m0X85K0Zz/giphy.gif" 
